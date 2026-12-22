@@ -4,7 +4,7 @@
   "compatibilityDate": "2026-10-13",
 
   "name": "cloudflare-agent",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "title": "Cloudflare Agent",
   "description": "An assistant that remembers each conversation, running on Cloudflare Workers with Think, Durable Objects and Workers AI. Needs no model API key.",
   "icon": "./icon.svg",
@@ -21,6 +21,7 @@
 
   "delivery": {
     "type": "webhook",
+    "apiVersion": "2026-07-01",
     "path": "/messengers/photon/webhook",
     "signature": "standard-webhooks",
   },
